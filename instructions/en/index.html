@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instructions for Use – MyDoctor</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header><div><strong style="font-size:24px">MyDoctor</strong><br>Instructions for Use</div></header>
+  <main><article class="card">
+    <h1>MyDoctor for iPhone and iPad</h1>
+    <p><strong>Instructions for Use · English draft · Revision 0.1 · 2 December 2026</strong></p>
+    <p><strong>Document status:</strong> Draft for the developer’s review. Confirm the final intended purpose, supported devices, regulatory status, and safety wording before publishing this document or using it as regulated medical-device labeling.</p>
+
+    <h2>1. Product and contact</h2>
+    <p><strong>Product:</strong> MyDoctor<br>
+       <strong>Developer and operator:</strong> MUDr. Martin Sedláček<br>
+       <strong>Support:</strong> <a href="mailto:mudr.martin.sedlacek@gmail.com">mudr.martin.sedlacek@gmail.com</a><br>
+       <strong>Privacy policy:</strong> <a href="https://mydoctorapp.cz/privacy/en/">https://mydoctorapp.cz/privacy/en/</a></p>
+
+    <h2>2. Intended users and intended purpose</h2>
+    <p>MyDoctor is designed for healthcare professionals. It helps prepare, review, organize, and transfer clinical documentation, including admission and ward-round notes, diagnoses and MKN-10 coding suggestions, medication records, source-document text, and discharge-report drafts. It may use OCR, speech recognition, and AI to extract, organize, or draft text from information supplied by the user.</p>
+    <p>MyDoctor does not make clinical decisions independently. The responsible healthcare professional must verify all patient information, diagnoses, codes, medication names and doses, results, recommendations, and generated text before using or entering them into a medical record. Do not use an unreviewed output to diagnose, prescribe, treat, or discharge a patient.</p>
+
+    <h2>3. Important warnings</h2>
+    <ul>
+      <li>AI-generated text can be incorrect, incomplete, out of date, or inconsistent with the source record. Verify every clinically relevant statement against the original documentation.</li>
+      <li>OCR and speech recognition can misread names, numbers, dates, units, medication names, doses, and negations. Check the source image or recording and correct the text.</li>
+      <li>Identifier removal is automated and cannot guarantee that every identifier is removed. Review the preview before every AI submission and remove remaining patient or staff identifiers.</li>
+      <li>Do not submit data unless you and your healthcare organization are authorized to process it using the selected feature and external service providers.</li>
+      <li>Do not rely on MyDoctor for emergency decisions, continuous patient monitoring, or as the sole source for diagnosis or treatment.</li>
+      <li>Keep the original source record available. MyDoctor drafts do not replace the official medical record or required clinical checks.</li>
+    </ul>
+
+    <h2>4. Before you begin</h2>
+    <ol>
+      <li>Install MyDoctor from the authorized app distribution channel and open the app.</li>
+      <li>Select the app language, Czech or English, where the language selector is available.</li>
+      <li>Use the app only on a device and in a workplace approved by your healthcare organization.</li>
+      <li>AI features require an active subscription and an internet connection. If access is not available, use the app’s local/manual functions or contact support.</li>
+    </ol>
+
+    <h2>5. Managing rooms, beds, and patients</h2>
+    <ol>
+      <li>Create or select a room and bed in the ward view.</li>
+      <li>Add a patient using the organization-approved identifier and patient details.</li>
+      <li>Verify the patient and bed before opening or editing a record. The user is responsible for preventing information from being entered into the wrong patient record.</li>
+      <li>Use the patient actions to open the relevant clinical section, document, medication record, or discharge workflow.</li>
+      <li>Remove or correct a patient record only in accordance with your organization’s record-management procedure.</li>
+    </ol>
+
+    <h2>6. Entering and reviewing clinical information</h2>
+    <p>Enter or dictate admission information, medical history, examination findings, ward-round notes, diagnoses, medication, and other clinical details in the corresponding fields. Review text after dictation. Confirm units, dates, laterality, negations, and whether a diagnosis is current, historical, suspected, or negated.</p>
+    <p>Use saved templates only when they are appropriate for the patient and encounter. A template is not a substitute for documenting the patient’s actual findings and plan.</p>
+
+    <h2>7. Scanning documents and using AI</h2>
+    <ol>
+      <li>Photograph or select a document in the relevant app section.</li>
+      <li>Review the OCR text against the source document and correct errors.</li>
+      <li>Before an AI request, MyDoctor applies on-device rules that remove recognized identifiers. The source photograph is not included in the AI request; the resulting clinical text and relevant clinical fields may be sent.</li>
+      <li>Review the anonymized preview. Remove any remaining names, dates of birth, record numbers, contact details, facility names, or other identifying details before continuing.</li>
+      <li>Start the requested AI function, such as processing admission documents, proposing diagnosis codes, reviewing clinical sources, or drafting a discharge report.</li>
+      <li>Compare every result with the original source. Confirm the selected diagnoses and edit the draft before copying, exporting, or using it.</li>
+    </ol>
+    <p>When an AI function is used, the cleaned clinical text is sent over HTTPS through the MyDoctor service to the OpenAI API for processing. The app also sends subscription verification data to check access. Review the Privacy Policy and your organization’s rules before using this feature with patient information.</p>
+
+    <h2>8. Medication and discharge drafts</h2>
+    <p>When extracting medication information, verify the medicine, strength, formulation, route, dose, frequency, duration, and any stop or change instructions against the source. Never rely on OCR or AI extraction alone for medication administration or prescribing.</p>
+    <p>When generating a discharge report, review the patient identity, diagnoses, operation or procedure, course, examination results, medication at discharge, follow-up, and recommendations. Resolve missing or conflicting information from the medical record. Do not accept invented or unsupported details.</p>
+
+    <h2>9. MyDoctor Bridge for computer transfer</h2>
+    <ol>
+      <li>Open <strong>Bridge for PC</strong> in the mobile app and select only the patients and records that may be transferred.</li>
+      <li>Open the selected Bridge address on the authorized computer.</li>
+      <li>Enter the six-digit pairing code displayed by the computer. The code is valid for five minutes.</li>
+      <li>Confirm the connection on the phone if prompted. Keep the phone on the Bridge screen while working.</li>
+      <li>Review transferred content on the computer and save it only in an organization-approved location.</li>
+      <li>End the session when finished. A Bridge session lasts no more than 30 minutes.</li>
+    </ol>
+    <p>Bridge is a temporary transfer feature, not a long-term patient-record storage service. Do not use a shared or public computer unless your organization has approved it and the session can be secured.</p>
+
+    <h2>10. Storage, privacy, and security</h2>
+    <p>Clinical records are stored on the device unless you explicitly use a transfer or online feature. AI features transmit cleaned clinical text and relevant fields to the MyDoctor service and OpenAI; they do not transmit the source photograph or audio recording in the AI request described above. Automated identifier removal can miss information, so human review remains required.</p>
+    <p>Use a device passcode, keep the operating system and app up to date, and follow your organization’s access-control, retention, and incident-reporting procedures. Do not share device access or pairing codes. For detailed data-processing information, see the Privacy Policy.</p>
+
+    <h2>11. Troubleshooting</h2>
+    <ul>
+      <li><strong>AI access unavailable:</strong> Check the internet connection and subscription status, then use Restore Purchases if available. Contact support if the issue continues.</li>
+      <li><strong>AI request rejected for privacy:</strong> Reopen the preview, remove remaining identifiers or attachments, and submit only the permitted text.</li>
+      <li><strong>OCR or AI result is wrong:</strong> Correct it using the original source. Do not use the unverified result.</li>
+      <li><strong>Bridge will not pair:</strong> Confirm both devices are online, the code has not expired, the selected Bridge address is correct, and no earlier session is still active. Create a new code if needed.</li>
+      <li><strong>Suspected data incident or security issue:</strong> Stop using the affected feature and follow your organization’s incident procedure. Contact support at the address below.</li>
+    </ul>
+
+    <h2>12. Support and adverse events</h2>
+    <p>For app support, report the app version, device model, operating-system version, the feature involved, and the time of the issue. Do not include patient identifiers in a support request. Contact <a href="mailto:mudr.martin.sedlacek@gmail.com">mudr.martin.sedlacek@gmail.com</a>.</p>
+
+    <h2>13. Document control</h2>
+    <p>This draft describes the app features reviewed for this document. The developer must verify the final instructions against the released app, supported devices, service-provider configuration, regulatory status, and applicable labeling before publication.</p>
+    <hr>
+    <p><strong>Developer:</strong> MUDr. Martin Sedláček<br>
+      <strong>Contact:</strong> <a href="mailto:mudr.martin.sedlacek@gmail.com">mudr.martin.sedlacek@gmail.com</a><br>
+      <strong>Product:</strong> MyDoctor</p>
+  </article></main>
+  <footer>© 2026 MUDr. Martin Sedláček · MyDoctor</footer>
+</body>
+</html>
