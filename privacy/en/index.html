@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy – MyDoctor</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header><div><strong style="font-size:24px">MyDoctor</strong><br>Privacy Policy</div></header>
+  <main><article class="card">
+    <h1>Privacy Policy – MyDoctor</h1>
+    <p><strong>Last updated: 2 December 2026</strong></p>
+
+    <h2>1. App operator and contact</h2>
+    <p>MyDoctor is operated and developed by <strong>MUDr. Martin Sedláček</strong>. Contact: <a href="mailto:mudr.martin.sedlacek@gmail.com">mudr.martin.sedlacek@gmail.com</a>.</p>
+
+    <h2>2. What MyDoctor does</h2>
+    <p>MyDoctor is a professional tool for healthcare workers. It helps prepare and manage clinical documentation, including admission and ward-round notes, discharge reports, medication and diagnosis records, document text recognition, translation, dictation, and temporary transfer through MyDoctor Bridge. AI-generated or extracted content is a draft. A qualified healthcare professional must review it and make all clinical decisions.</p>
+
+    <h2>3. Information processed</h2>
+    <p>Depending on how the app is used, information may include patient names and identifiers stored locally, medical history, diagnoses, medication and doses, laboratory and examination results, operation records, clinical notes, documents, and dictated text. Such content may constitute personal data and special-category health data under applicable law. The app also processes purchase verification data from Apple or Google to validate a subscription and enforce access limits, as well as technical request data needed to operate and secure the service.</p>
+
+    <h2>4. Local storage, OCR, and photos</h2>
+    <p>Clinical records and source documents are stored on the user’s device. OCR uses Google ML Kit text recognition on the device. Source photographs and image attachments are not included in MyDoctor’s AI request payload. The user can review and edit recognized text before using it.</p>
+
+    <h2>5. Identifier removal before AI processing</h2>
+    <p>Before an AI request is sent, MyDoctor applies deterministic identifier-removal rules on the device. These rules are designed to remove recognized direct identifiers such as names, dates of birth, personal identifiers, contact details, addresses, and facility names. The server also rejects payloads containing identifiers that its validation rules recognize. This process reduces risk but cannot guarantee complete anonymization: unusual, misspelled, or unlabelled identifiers may remain. Users must review the preview and remove any remaining identifying information before submitting a request.</p>
+
+    <h2>6. AI features and service providers</h2>
+    <p>When a user invokes an AI feature, the cleaned clinical text and relevant clinical fields are transmitted over HTTPS to the MyDoctor service hosted on Cloudflare. The service sends the cleaned text to the OpenAI API, currently using the GPT-4.1 mini model, to generate or review the requested draft. The AI request contains clinical information; it is not correct to say that no information is sent to AI. MyDoctor does not intentionally store the clinical request or response in a persistent patient-record database on its AI service.</p>
+    <p>The AI request also carries the Apple or Google purchase verification token in an authorization header so the service can validate subscription access and usage limits. This means the service can associate an AI request with the app subscription used for authorization, even though patient identifiers are removed from the clinical text. Do not use the app to submit data unless the healthcare provider has authority and an appropriate legal basis to do so.</p>
+    <p>OpenAI states that API inputs and outputs are not used to train its foundation models by default. Under standard API settings, OpenAI may retain content in abuse-monitoring logs for up to 30 days, subject to its applicable terms and exceptions. Cloudflare processes network and service data as part of hosting and security. Their current privacy notices and applicable service terms govern their processing.</p>
+
+    <h2>7. MyDoctor Bridge</h2>
+    <p>MyDoctor Bridge is an optional, temporary connection between the mobile app and a computer. The user selects which records to transfer. The connection uses HTTPS and encrypts document content for the paired session. A pairing code expires after five minutes and a session ends within 30 minutes. Bridge content is processed to provide the transfer and is not intended as permanent storage.</p>
+
+    <h2>8. Dictation and translation</h2>
+    <p>Dictation and text-to-speech may use operating-system services on the user’s device. The way voice data is processed depends on the operating system, device settings, and the provider of that service. MyDoctor’s AI request sends text, not the original source photograph or audio recording. Translation may use models available on the device; downloading a model may require an internet connection.</p>
+
+    <h2>9. Payments, advertising, and tracking</h2>
+    <p>Subscriptions are purchased and managed through Apple’s App Store or Google Play. MyDoctor receives purchase verification data needed to validate entitlement; it does not receive the user’s full payment-card details. MyDoctor does not sell health data, use it for advertising, or use it to track users across other companies’ apps and websites.</p>
+
+    <h2>10. Roles and user responsibilities</h2>
+    <p>When a healthcare provider uses MyDoctor to prepare records in the course of care, that provider or healthcare organization determines why and how patient data is processed and is generally responsible for the applicable legal basis, notices, access controls, retention, and patient-rights requests. The operator of MyDoctor may process those records on the provider’s instructions when the provider uses the service for that purpose. Users must follow their organization’s policies and submit only data they are authorized to process.</p>
+
+    <h2>11. Retention and deletion</h2>
+    <p>Locally stored records remain on the device until the user or the organization deletes them. MyDoctor’s AI service processes request content to provide the requested response and does not intentionally retain it in a persistent patient-record database. OpenAI’s standard abuse-monitoring retention may apply as described above. Subscription verification and security metadata may be retained as needed to provide, secure, and administer the service and to comply with legal obligations.</p>
+
+    <h2>12. Security</h2>
+    <p>MyDoctor uses technical measures including secure device storage, HTTPS, identifier minimization, server-side validation, and encryption for Bridge transfers. No electronic storage or transmission method can guarantee absolute security. Users should not submit identifiable patient information to an AI feature and should follow their employer’s security requirements.</p>
+
+    <h2>13. Privacy rights and requests</h2>
+    <p>For patient-record requests, contact the healthcare provider or organization responsible for the record. For questions about the MyDoctor app, purchase verification, or data processed by its operator, contact <a href="mailto:mudr.martin.sedlacek@gmail.com">mudr.martin.sedlacek@gmail.com</a>. Applicable data-protection rights depend on the role of the relevant controller and the law that applies.</p>
+
+    <h2>14. Changes to this policy</h2>
+    <p>This policy may be updated when the app’s features, service providers, or legal requirements change. The latest version will be published on this page.</p>
+
+    <hr>
+    <p><strong>Operator and developer:</strong> MUDr. Martin Sedláček<br>
+      <strong>Contact:</strong> <a href="mailto:mudr.martin.sedlacek@gmail.com">mudr.martin.sedlacek@gmail.com</a><br>
+      <strong>App:</strong> MyDoctor</p>
+  </article></main>
+  <footer>© 2026 MUDr. Martin Sedláček · MyDoctor</footer>
+</body>
+</html>
